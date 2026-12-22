@@ -178,6 +178,7 @@ async def main() -> None:
         str(cfg.session_path),
         cfg.api_id,
         cfg.api_hash,
+        device_model="call-notify",
         connection_retries=None,
         retry_delay=RECONNECT_DELAY,
     )
